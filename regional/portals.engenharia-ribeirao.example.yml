@@ -1,0 +1,95 @@
+# Modelo regional — copiar para portals.yml (arquivo local, ignorado pelo Git).
+index: off
+scan_history:
+  dedup_include_location: true
+  recheck_after_days: 30
+title_filter:
+  positive:
+    - "engenheir + segurança"
+    - "engenheir + seguranca"
+    - "engenheir + mecânic"
+    - "engenheir + mecanic"
+    - "engenheir + manutenção"
+    - "engenheir + manutencao"
+    - "engenheir + projetos"
+    - "coordena + segurança"
+    - "coordena + SST"
+    - "coordena + manutenção"
+    - "coordena + SSMA"
+    - "especialista + segurança"
+    - "especialista + NR-12"
+    - "NR-12"
+    - "NR12"
+    - "consultor + segurança"
+    - "projetista + mecânic"
+    - "projetista + mecanic"
+    - "analista + manutenção"
+    - "analista + manutencao"
+  negative:
+    - "estagiário"
+    - "estagiaria"
+    - "estágio"
+    - "aprendiz"
+    - "técnico de segurança do trabalho"
+    - "tecnico de seguranca do trabalho"
+    - "auxiliar"
+    - "assistente"
+location_filter:
+  strict: true
+  remote_title_fallback: false
+  allow:
+    - Cravinhos
+    - Ribeirão Preto
+    - Ribeirao Preto
+    - Sertãozinho
+    - Sertaozinho
+    - Serrana
+    - Jardinópolis
+    - Jardinopolis
+    - Brodowski
+    - São Simão
+    - Sao Simao
+    - Pradópolis
+    - Pradopolis
+    - Guatapará
+    - Guatapara
+    - Luiz Antônio
+    - Luiz Antonio
+    - Dumont
+    - Pontal
+    - Batatais
+    - Bonfim Paulista
+    - Barrinha
+    - Santa Rita do Passa Quatro
+job_boards:
+  - name: Gupy Engenharia SP
+    provider: gupy
+    careers_url: https://portal.gupy.io
+    enabled: true
+    max_pages: 5
+    gupy:
+      state: São Paulo
+      since_days: 30
+      keywords:
+        - Segurança do Trabalho
+        - Segurança Trabalho
+        - Engenheiro Mecânico
+        - Engenheira Mecânica
+        - Engenheiro de Projetos
+        - Engenheiro de Manutenção
+        - NR-12
+        - Projetista Mecânico
+        - Analista de Manutenção
+        - SSMA
+        - SST
+tracked_companies: []
+search_queries:
+  - name: Engenharia SST regional
+    query: '("engenheiro de segurança do trabalho" OR "engenheiro segurança trabalho" OR "coordenador SST") ("Cravinhos" OR "Ribeirão Preto" OR "Sertãozinho" OR "Serrana") vaga'
+    enabled: true
+  - name: Engenharia Mecânica regional
+    query: '("engenheiro mecânico" OR "engenheiro de projetos" OR "engenheiro de manutenção" OR "projetista mecânico") ("Cravinhos" OR "Ribeirão Preto" OR "Sertãozinho" OR "Jardinópolis") vaga'
+    enabled: true
+  - name: Consultoria NR-12 regional
+    query: '("NR-12" OR "segurança de máquinas") ("engenheiro" OR "consultor") ("Ribeirão Preto" OR "Cravinhos" OR "Sertãozinho") oportunidade'
+    enabled: true
